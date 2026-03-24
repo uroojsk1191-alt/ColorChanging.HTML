@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Automatic Background Color Change</title>
+
+        <style>
+            html, body {
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                animation: color-change 10s infinite linear alternate;
+                display: flex;
+                justify-content: center;
+                color: white;
+                font-family: sans-serif;
+            }
+
+            @keyframes color-change {
+                0% {
+                    background-color: #ff0000;
+                }
+                25%{
+                     background-color: #ffa500;
+                }
+                50% {
+                    background-color: #ffff00;
+                }
+                75% {
+                    background-color: #008000;
+                }
+                100% {
+                    background-color: #0000ff;
+                }
+            }
+        </style>
+    </head>
+</html>
